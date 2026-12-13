@@ -1,7 +1,7 @@
 # Maintainer: MaiN
 pkgname=main-keyboard-git
-pkgver=1.0.0
-pkgrel=3
+pkgver=r20.9edd7cb
+pkgrel=1
 pkgdesc="KDE Wayland on-screen keyboard with Greek and US layouts"
 arch=('any')
 url="https://github.com/0x024B6/maiN-keyboard"
@@ -11,7 +11,7 @@ makedepends=('git')
 provides=('main-keyboard')
 conflicts=('main-keyboard')
 install=main-keyboard.install
-source=("git+$url.git")
+source=("git+$url.git#branch=greek-layout-kde-sync")
 sha256sums=('SKIP')
 
 pkgver() {
